@@ -67,7 +67,7 @@ jobs:
       - name: Authenticate build inputs from the release asset
         shell: bash
         env:
-          GH_TOKEN: ${{ github.token }}
+          ASSET_URL: ${{ secrets.NEXORA_IOS_ASSET_URL }}
           ARCHIVE_KEY: ${{ secrets.NEXORA_IOS_SOURCE_KEY }}
           ASSET_ID: ${{ inputs.source_asset_id }}
           EXPECTED: ${{ inputs.source_sha256 }}
@@ -77,14 +77,18 @@ jobs:
           node --input-type=module <<'NODE'
           import { createHash, createDecipheriv } from 'node:crypto';
           import { writeFileSync } from 'node:fs';
-          const {ASSET_ID, EXPECTED, ARCHIVE_KEY, GH_TOKEN, GITHUB_REPOSITORY} = process.env;
+          const {ASSET_ID, EXPECTED, ARCHIVE_KEY, ASSET_URL} = process.env;
           if (!/^[1-9][0-9]*$/.test(ASSET_ID) || !/^[a-f0-9]{64}$/i.test(EXPECTED)) throw Error('Invalid input');
           const key = Buffer.from(ARCHIVE_KEY ?? '', 'base64');
           if (key.length !== 32) throw Error('Missing or invalid source key');
-          const response = await fetch('https://api.github.com/repos/' + GITHUB_REPOSITORY + '/releases/assets/' + ASSET_ID, {
-            headers: { Authorization: 'Bearer ' + GH_TOKEN, Accept: 'application/octet-stream', 'User-Agent': 'Nexora-Builder' },
+          // A read-only job cannot access draft attachments through the Releases API.
+          // The one-hour GitHub download URL grants access to one encrypted asset.
+          const source = new URL(ASSET_URL);
+          if (source.protocol !== 'https:' || source.hostname !== 'release-assets.githubusercontent.com') throw Error('Invalid asset location');
+          const response = await fetch(source, {
+            redirect: 'error',
             signal: AbortSignal.timeout(120000)
-          });
+          }).catch(() => { throw Error('Asset download failed. Renew the asset URL.'); });
           if (!response.ok) throw Error('Release asset HTTP ' + response.status);
           const blob = Buffer.from(await response.arrayBuffer());
           if (blob.length < 29 || createHash('sha256').update(blob).digest('hex') !== EXPECTED.toLowerCase()) {
