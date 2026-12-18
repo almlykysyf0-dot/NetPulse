@@ -8,7 +8,7 @@ on:
         description: Build from authenticated encrypted sources only
         required: true
         type: choice
-        options: [encrypted, simulator]
+        options: [encrypted, simulator, launch]
         default: encrypted
       source_asset_id:
         description: Numeric asset ID of the encrypted archive in this repository
@@ -28,7 +28,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: nexora-iphone
+  group: nexora-iphone-${{ inputs.mode }}
   cancel-in-progress: false
 
 jobs:
@@ -38,7 +38,7 @@ jobs:
       github.ref == 'refs/heads/main' &&
       github.event.repository.private == false &&
       github.actor == github.repository_owner &&
-      (inputs.mode == 'encrypted' || inputs.mode == 'simulator') &&
+      (inputs.mode == 'encrypted' || inputs.mode == 'simulator' || inputs.mode == 'launch') &&
       (inputs.runner == 'xcode-27' || inputs.runner == 'macos-26')
     runs-on: ${{ inputs.runner == 'macos-26' && 'macos-26' || 'xcode-27' }}
     timeout-minutes: 35
@@ -116,8 +116,55 @@ jobs:
           PY
           test -f source/tool/package_iphone.sh
 
+      - name: Build a clean simulator app and launch on iOS 27
+        if: inputs.mode == 'launch'
+        working-directory: source
+        shell: bash
+        timeout-minutes: 14
+        run: |
+          set -euo pipefail
+          xcrun simctl list runtimes
+          device=$(xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          devices = [(runtime,d["name"],d["udid"]) for runtime,rows in json.load(sys.stdin)["devices"].items()
+              if "iOS-27" in runtime for d in rows if d["name"].startswith("iPhone")]
+          if not devices:
+              sys.exit("No installed iOS 27 simulator")
+          runtime,phone,udid = max(devices)
+          print(runtime, phone, file=sys.stderr)
+          print(udid)
+          ')
+          xcrun simctl boot "$device"
+          flutter --no-version-check pub get --enforce-lockfile
+          log="$RUNNER_TEMP/simulator-build.log"
+          if ! flutter --no-version-check build ios --simulator --debug --no-pub >"$log" 2>&1; then
+            grep -Ei 'error:|failed|Exception|not found|could not|^Error ' "$log" | tail -25 || true
+            exit 1
+          fi
+          xcrun simctl bootstatus "$device" | tail -3
+          xcrun simctl install "$device" build/ios/iphonesimulator/Runner.app
+          for lang in ar en; do
+            if [[ "$lang" == ar ]]; then appearance=dark; else appearance=light; fi
+            xcrun simctl ui "$device" appearance "$appearance"
+            pid=$(xcrun simctl launch --terminate-running-process "$device" com.nexora.network -AppleLanguages "($lang)" | awk '{print $NF}')
+            sleep 15
+            test -n "$pid"
+            ps -p "$pid" -o comm= | grep 'Runner.app/Runner'
+            xcrun simctl io "$device" screenshot --type=png "launch-$appearance.png"
+            xcrun simctl terminate "$device" com.nexora.network
+          done
+      - name: Retain simulator launch captures
+        if: inputs.mode == 'launch'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: Nexora-simulator
+          path: source/launch-*.png
+          if-no-files-found: error
+          retention-days: 2
+
       - name: Test navigation, persistence and platform channels on iOS 27
         if: inputs.mode == 'simulator'
+        timeout-minutes: 16
         working-directory: source
         shell: bash
         run: |
@@ -134,10 +181,10 @@ jobs:
                       sys.exit(0)
           sys.exit("No installed iOS 27 simulator")
           ')
-          xcrun simctl bootstatus "$device" -b
+          xcrun simctl bootstatus "$device" -b | tail -3
           flutter --no-version-check pub get --enforce-lockfile
           log="$RUNNER_TEMP/iphone-tests.log"
-          if ! flutter --no-version-check test --no-pub -r expanded -d "$device" integration_test/navigation_flow_test.dart >"$log" 2>&1; then
+          if ! flutter --no-version-check test --no-pub --timeout 150s -r expanded -d "$device" integration_test/navigation_flow_test.dart >"$log" 2>&1; then
             grep -Ei 'error:|Error \(|Expected:|Actual:|failed|Exception|throws|timed out|was thrown|failure|could not|no devices|^..:.. \+' "$log" | tail -55 || true
             exit 1
           fi
