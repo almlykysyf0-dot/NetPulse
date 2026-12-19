@@ -5,14 +5,16 @@
 <p align="center"><strong>تابع استهلاك الإنترنت وتحكّم بباقاتك على أندرويد</strong><br>
 Track your data usage and plans on Android</p>
 <p align="center">
-  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.0/Nexora-arm64.apk"><strong>تنزيل Nexora 2.2.0 لأندرويد · 21.51 MB</strong></a>
+  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.1/Nexora-arm64.apk"><strong>تنزيل Nexora 2.2.1 لأندرويد · 21.51 MB</strong></a>
 </p>
 <p align="center">Android 7.0+ · ARM64 · APK<br>
-<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
+<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.1/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
 
-## قياس الاستهلاك في 2.2.0
+## قياس الاستهلاك في 2.2.1
 
-اختر الفترة والشبكة، ثم افتح تفاصيل أي تطبيق لمقارنة التنزيل والرفع بالبايت ومعرفة وقت التحديث. من الإعدادات يمكنك اختيار وحدات عشرية مثل GB أو ثنائية مثل GiB دون تغيير حدود باقتك. يساوي 1 GiB نحو 1.074 GB.
+هوية فيروزية، وعدسة زجاجية ترتفع مع السحب، وخيارات أبسط للاستهلاك والإشعارات. يتكيّف عرض الاستهلاك تلقائيًا على شاومي وردمي وPOCO. اسأل المساعد عن حصتك اليومية أو قارن استهلاك اليوم بأمس.
+
+اختر الفترة والشبكة من زر الخيارات. يبدأ «اليوم» من منتصف الليل. عند مقارنة تطبيق بإعدادات الهاتف، تأكد من تطابق الشبكة وبداية الفترة. تظهر حركة البيانات على أجهزة شاومي وردمي وPOCO بوحدات ثنائية مثل GiB، وتبقى سعة الباقة وحدودها بالبايت كما حُفظت.
 
 عند أول تشغيل، اضغط **السماح بالوصول إلى بيانات الاستخدام** ثم فعّل Nexora وارجع. إذا ظهرت قائمة فارغة، افتح **قائمة التطبيقات الكاملة** وتأكد أنك تستخدم الملف الشخصي الصحيح. الإشعارات اختيارية، ويمكنك متابعة القياس دون تشغيل VPN.
 
@@ -30,7 +32,7 @@ Track your data usage and plans on Android</p>
 
 ## التثبيت والتحديث
 
-ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.2.0).
+ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.2.1).
 
 ## ماذا يقدّم Nexora على Android؟
 
@@ -41,9 +43,9 @@ Track your data usage and plans on Android</p>
 
 يلزم إذن الوصول إلى الاستخدام لقراءة إحصاءات التطبيقات. قد تتأخر عدّادات أندرويد، ويحتاج الحجب إلى تشغيل VPN محلي. تقارير التصدير غير مشفّرة وقد تتضمن أسماء التطبيقات. اختر مكانًا خاصًا لحفظها.
 
-## Android 2.2.0
+## Android 2.2.1
 
-Compare raw bytes, GB and GiB for the same network and time window. Usage access and notifications have separate controls. The local VPN is only needed for blocking.
+A teal look, a glass lens that lifts as you drag, and simpler usage filters and alerts. Traffic display adapts automatically on Xiaomi, Redmi and POCO. Ask the offline assistant about your daily budget or compare today with yesterday. Usage access and notifications have separate controls. The local VPN is only needed for blocking.
 
 Try **“Add 10 GB for 10 days”** in the offline assistant. Review the network, amount and exact dates before saving. If you omit the duration, Nexora asks for it. Your messages stay on your device. Install the signed update over your existing app to keep local data.
 
