@@ -5,14 +5,14 @@
 <p align="center"><strong>تابع استهلاك الإنترنت وتحكّم بباقاتك على أندرويد</strong><br>
 Track your data usage and plans on Android</p>
 <p align="center">
-  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.2/Nexora-arm64.apk"><strong>تنزيل Nexora 2.2.2 لأندرويد · 21.58 MB</strong></a>
+  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.3/Nexora-arm64.apk"><strong>تنزيل Nexora 2.2.3 لأندرويد · 21.58 MB</strong></a>
 </p>
 <p align="center">Android 7.0+ · ARM64 · APK<br>
-<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.2/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
+<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.3/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
 
-## قياس الاستهلاك في 2.2.2
+## قياس الاستهلاك في 2.2.3
 
-صحّحنا عرض استهلاك التطبيقات بوحدات MiB وGiB، وحسّنّا وضوح الوضع الداكن. تظهر الأرقام قبل اكتمال الرسم. للمقارنة مع إعدادات الهاتف اختر الشبكة والفترة نفسيهما، أو «Wi-Fi · 4 أسابيع» إذا كانت دورة الواي فاي 28 يومًا.
+عادت وحدات GB وMB في تقارير أندرويد والتنبيهات. حافظنا على أرقام شاومي وردمي وPOCO، وأعدنا العرض العشري لسامسونج وهواوي وهونر وبقية الأجهزة. تظهر حصة نقطة الاتصال ضمن الإجمالي، ويمكنك تحديد وقت نهاية التقرير من «فترات أخرى» لمقارنته بإعدادات الهاتف.
 
 على شاومي وردمي وPOCO، اختر **هذا الشهر** و**Wi-Fi** عندما يعرض النظام استهلاك الواي فاي للشهر الحالي. إذا كانت شاشة النظام تعرض 28 يومًا، افتح **فترات أخرى** ثم **Wi-Fi · 4 أسابيع** وراجع تاريخي البداية والنهاية. يعرض Nexora الأرقام بدقّة منزلتين عند الحاجة. تبقى سعة الباقات والحدود كما أدخلتها.
 
@@ -32,7 +32,7 @@ Track your data usage and plans on Android</p>
 
 ## التثبيت والتحديث
 
-ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.2.2).
+ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.2.3).
 
 ## ماذا يقدّم Nexora على Android؟
 
@@ -43,9 +43,9 @@ Track your data usage and plans on Android</p>
 
 يلزم إذن الوصول إلى الاستخدام لقراءة إحصاءات التطبيقات. قد تتأخر عدّادات أندرويد، ويحتاج الحجب إلى تشغيل VPN محلي. تقارير التصدير غير مشفّرة وقد تتضمن أسماء التطبيقات. اختر مكانًا خاصًا لحفظها.
 
-## Android 2.2.2
+## Android 2.2.3
 
-App usage now uses MiB and GiB consistently, with clearer dark mode and totals that load before the chart. Match the network and dates in Settings. For a 28-day cycle, choose Wi-Fi · 4 weeks. For Xiaomi’s monthly Wi-Fi screen, select This month and Wi-Fi. Usage access and notifications have separate controls. The local VPN is only needed for blocking.
+Android reports and notifications use GB and MB. Xiaomi, Redmi and POCO retain their previous readings. Samsung, Huawei, Honor and other devices return to decimal units for standard reports. Hotspot use is included in the total. Set the end time under More periods to compare readings. For Xiaomi’s monthly Wi-Fi screen, select This month and Wi-Fi. Usage access and notifications have separate controls. The local VPN is only needed for blocking.
 
 Try **“Add 10 GB for 10 days”** in the offline assistant. Review the network, amount and exact dates before saving. If you omit the duration, Nexora asks for it. Your messages stay on your device. Install the signed update over your existing app to keep local data.
 
