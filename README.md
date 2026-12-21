@@ -5,16 +5,16 @@
 <p align="center"><strong>تابع استهلاك الإنترنت وتحكّم بباقاتك على أندرويد</strong><br>
 Track your data usage and plans on Android</p>
 <p align="center">
-  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.2/Nexora-arm64.apk"><strong>تنزيل Nexora 2.3.2 لأندرويد · 21.65 MB</strong></a>
+  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.3/Nexora-arm64.apk"><strong>تنزيل Nexora 2.3.3 لأندرويد · 21.45 MB</strong></a>
 </p>
 <p align="center">Android 7.0+ · ARM64 · APK<br>
-<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.2/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
+<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.3/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
 
-## الجديد في 2.3.2
+## الجديد في 2.3.3
 
-صحّحنا عرض استهلاك الواي فاي لأربعة أسابيع على أجهزة سامسونج، وسرّعنا ظهور الإجمالي عند تحديث التقرير. يمكنك الآن تفعيل «ملخص نهاية اليوم» لمقارنة الواي فاي وبيانات الهاتف باليوم السابق وفتح التفاصيل من الإشعار.
+يستمر الحجب النشط عند سحب Nexora من التطبيقات الأخيرة. لتلقّي تنبيهات الباقات بعد إغلاق الواجهة، افتح **الإعدادات ← الإشعارات** وفعّل **التنبيهات بعد إغلاق التطبيق**. قد يؤخر النظام التنبيهات أو يقطع الحماية مؤقتًا. بعد الإيقاف الإجباري افتح التطبيق وتحقّق من حالة الحماية.
 
-من **الإعدادات ← الإشعارات** فعّل **ملخص نهاية اليوم**. يعرض كل سهم اتجاه استهلاك الشبكة مقارنة باليوم السابق. يستند الملخص إلى آخر يوم مكتمل، وقد يؤخّر أندرويد وصوله بعد منتصف الليل.
+اختر الثانية لاعتماد الوقت فورًا، أو اضغط «حسنًا» لاعتماد الوقت المعروض. اختصرنا فترات التقرير وأخفينا خيارات التصفية غير المستخدمة مع الحفاظ على طريقة حساب الاستهلاك.
 
 ## الحجب والتنبيهات
 
@@ -44,7 +44,7 @@ Track your data usage and plans on Android</p>
 
 ## التثبيت والتحديث
 
-ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.3.2).
+ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.3.3).
 
 ## ماذا يقدّم Nexora على Android؟
 
@@ -55,9 +55,9 @@ Track your data usage and plans on Android</p>
 
 يلزم إذن الوصول إلى الاستخدام لقراءة إحصاءات التطبيقات. قد تتأخر عدّادات أندرويد، ويحتاج الحجب إلى تشغيل VPN محلي. تقارير التصدير غير مشفّرة وقد تتضمن أسماء التطبيقات. اختر مكانًا خاصًا لحفظها.
 
-## Android 2.3.2
+## Android 2.3.3
 
-The four-week Wi-Fi report now uses decimal GB and MB on Samsung One UI. The total can appear while the app list loads. Turn on End-of-day report to compare Wi-Fi and mobile data with the previous day, then tap the notification for details.
+Active blocks continue when you swipe Nexora away. Enable Alerts after closing Nexora in notification settings. Select a second to confirm a time immediately. Report filters are simpler and usage calculations remain unchanged.
 
 Try **“Add 10 GB for 10 days”** in the offline assistant. Review the network, amount and exact dates before saving. If you omit the duration, Nexora asks for it. Your messages stay on your device. Install the signed update over your existing app to keep local data.
 
