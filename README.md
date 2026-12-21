@@ -5,16 +5,22 @@
 <p align="center"><strong>تابع استهلاك الإنترنت وتحكّم بباقاتك على أندرويد</strong><br>
 Track your data usage and plans on Android</p>
 <p align="center">
-  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.3/Nexora-arm64.apk"><strong>تنزيل Nexora 2.2.3 لأندرويد · 21.58 MB</strong></a>
+  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.0/Nexora-arm64.apk"><strong>تنزيل Nexora 2.3.0 لأندرويد · 21.65 MB</strong></a>
 </p>
 <p align="center">Android 7.0+ · ARM64 · APK<br>
-<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.2.3/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
+<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
 
-## قياس الاستهلاك في 2.2.3
+## الحجب والتنبيهات في 2.3.0
 
-عادت وحدات GB وMB في تقارير أندرويد والتنبيهات. حافظنا على أرقام شاومي وردمي وPOCO، وأعدنا العرض العشري لسامسونج وهواوي وهونر وبقية الأجهزة. تظهر حصة نقطة الاتصال ضمن الإجمالي، ويمكنك تحديد وقت نهاية التقرير من «فترات أخرى» لمقارنته بإعدادات الهاتف.
+من «الباقات» اختر باقة سارية لها سعة محددة وقياس تلقائي، أو أنشئ واحدة. فعّل «حجب الإنترنت عند نفاد الباقة»، ثم راجع الشبكة والسعة وأكّد استخدام VPN المحلي. تختار باقة واحدة للحجب. يُقاس استهلاك شبكتها فقط، وعند النفاد يشمل الحجب تطبيقات الملف الشخصي على الواي فاي وبيانات الهاتف معًا. لا يحتاج القياس العادي أو الإشعار وحده إلى VPN.
 
-على شاومي وردمي وPOCO، اختر **هذا الشهر** و**Wi-Fi** عندما يعرض النظام استهلاك الواي فاي للشهر الحالي. إذا كانت شاشة النظام تعرض 28 يومًا، افتح **فترات أخرى** ثم **Wi-Fi · 4 أسابيع** وراجع تاريخي البداية والنهاية. يعرض Nexora الأرقام بدقّة منزلتين عند الحاجة. تبقى سعة الباقات والحدود كما أدخلتها.
+عند النفاد افتح Nexora واختر **تجديد الباقة** أو **رفع الحجب** أو **الإبقاء على الحجب**. يعمل رفع الحجب دون اتصال ويبقي قواعد التطبيقات المنفردة. يُسجّل التجديد دورة جديدة بعد تجديدها لدى مزوّدك. أعد تفعيل الحماية بعد إعادة تشغيل الجهاز.
+
+لتلقّي التنبيهات عند إغلاق التطبيق، افتح **الإعدادات ← الإشعارات** وفعّل **التنبيهات بعد إغلاق التطبيق**. يعرض Nexora حالة الجدولة ووقت آخر فحص. قد تؤخّر قيود البطارية وقراءات أندرويد التنبيه أو قطع الاتصال، لذلك قد يتجاوز الاستهلاك الحد. لا يشمل الحجب بالضرورة مشاركة نقطة الاتصال أو ملف العمل.
+
+## مقارنة الاستهلاك
+
+اختر نفس الشبكة والفترة المعروضتين في هاتفك. إذا كانت إعدادات شاومي تعرض استهلاك الواي فاي للشهر، اختر **هذا الشهر** و**Wi-Fi**. إذا كانت تعرض دورة مدتها 28 يومًا فاختر **Wi-Fi · 4 أسابيع** من قائمة الفترات وراجع توقيت البداية والنهاية. تظهر وحدات GB وMB في التقارير. تبقى سعة الباقات وحدودها بالبايتات الأصلية.
 
 عند أول تشغيل، اضغط **السماح بالوصول إلى بيانات الاستخدام** ثم فعّل Nexora وارجع. إذا ظهرت قائمة فارغة، افتح **قائمة التطبيقات الكاملة** وتأكد أنك تستخدم الملف الشخصي الصحيح. الإشعارات اختيارية، ويمكنك متابعة القياس دون تشغيل VPN.
 
@@ -32,7 +38,7 @@ Track your data usage and plans on Android</p>
 
 ## التثبيت والتحديث
 
-ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.2.3).
+ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.3.0).
 
 ## ماذا يقدّم Nexora على Android؟
 
@@ -43,9 +49,9 @@ Track your data usage and plans on Android</p>
 
 يلزم إذن الوصول إلى الاستخدام لقراءة إحصاءات التطبيقات. قد تتأخر عدّادات أندرويد، ويحتاج الحجب إلى تشغيل VPN محلي. تقارير التصدير غير مشفّرة وقد تتضمن أسماء التطبيقات. اختر مكانًا خاصًا لحفظها.
 
-## Android 2.2.3
+## Android 2.3.0
 
-Android reports and notifications use GB and MB. Xiaomi, Redmi and POCO retain their previous readings. Samsung, Huawei, Honor and other devices return to decimal units for standard reports. Hotspot use is included in the total. Set the end time under More periods to compare readings. For Xiaomi’s monthly Wi-Fi screen, select This month and Wi-Fi. Usage access and notifications have separate controls. The local VPN is only needed for blocking.
+Choose one active plan for an optional internet cutoff. When Android reports that its allowance is exhausted, the local VPN blocks apps in your profile on Wi-Fi and mobile data. Renew, unblock or keep the cutoff offline. Check background alert status in Settings. The four-week Wi-Fi comparison is now available in the main period list.
 
 Try **“Add 10 GB for 10 days”** in the offline assistant. Review the network, amount and exact dates before saving. If you omit the duration, Nexora asks for it. Your messages stay on your device. Install the signed update over your existing app to keep local data.
 
