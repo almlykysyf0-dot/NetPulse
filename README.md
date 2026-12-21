@@ -5,12 +5,18 @@
 <p align="center"><strong>تابع استهلاك الإنترنت وتحكّم بباقاتك على أندرويد</strong><br>
 Track your data usage and plans on Android</p>
 <p align="center">
-  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.0/Nexora-arm64.apk"><strong>تنزيل Nexora 2.3.0 لأندرويد · 21.65 MB</strong></a>
+  <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.2/Nexora-arm64.apk"><strong>تنزيل Nexora 2.3.2 لأندرويد · 21.65 MB</strong></a>
 </p>
 <p align="center">Android 7.0+ · ARM64 · APK<br>
-<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
+<a href="https://waqar.free.je/index.php#download">الموقع الرسمي</a> · <a href="https://github.com/almlykysyf0-dot/NetPulse/releases/download/v2.3.2/SHA256SUMS.txt">SHA-256</a> · <a href="https://waqar.free.je/index.php#contact">الدعم</a></p>
 
-## الحجب والتنبيهات في 2.3.0
+## الجديد في 2.3.2
+
+صحّحنا عرض استهلاك الواي فاي لأربعة أسابيع على أجهزة سامسونج، وسرّعنا ظهور الإجمالي عند تحديث التقرير. يمكنك الآن تفعيل «ملخص نهاية اليوم» لمقارنة الواي فاي وبيانات الهاتف باليوم السابق وفتح التفاصيل من الإشعار.
+
+من **الإعدادات ← الإشعارات** فعّل **ملخص نهاية اليوم**. يعرض كل سهم اتجاه استهلاك الشبكة مقارنة باليوم السابق. يستند الملخص إلى آخر يوم مكتمل، وقد يؤخّر أندرويد وصوله بعد منتصف الليل.
+
+## الحجب والتنبيهات
 
 من «الباقات» اختر باقة سارية لها سعة محددة وقياس تلقائي، أو أنشئ واحدة. فعّل «حجب الإنترنت عند نفاد الباقة»، ثم راجع الشبكة والسعة وأكّد استخدام VPN المحلي. تختار باقة واحدة للحجب. يُقاس استهلاك شبكتها فقط، وعند النفاد يشمل الحجب تطبيقات الملف الشخصي على الواي فاي وبيانات الهاتف معًا. لا يحتاج القياس العادي أو الإشعار وحده إلى VPN.
 
@@ -38,7 +44,7 @@ Track your data usage and plans on Android</p>
 
 ## التثبيت والتحديث
 
-ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.3.0).
+ثبّت الملف الموقّع فوق الإصدار المثبّت للاحتفاظ بباقاتك وإعداداتك. رابط التنزيل مخصّص لهواتف ARM64. للأجهزة الأخرى يتوفر ملف التوافق ضمن [مرفقات الإصدار نفسه](https://github.com/almlykysyf0-dot/NetPulse/releases/tag/v2.3.2).
 
 ## ماذا يقدّم Nexora على Android؟
 
@@ -49,9 +55,9 @@ Track your data usage and plans on Android</p>
 
 يلزم إذن الوصول إلى الاستخدام لقراءة إحصاءات التطبيقات. قد تتأخر عدّادات أندرويد، ويحتاج الحجب إلى تشغيل VPN محلي. تقارير التصدير غير مشفّرة وقد تتضمن أسماء التطبيقات. اختر مكانًا خاصًا لحفظها.
 
-## Android 2.3.0
+## Android 2.3.2
 
-Choose one active plan for an optional internet cutoff. When Android reports that its allowance is exhausted, the local VPN blocks apps in your profile on Wi-Fi and mobile data. Renew, unblock or keep the cutoff offline. Check background alert status in Settings. The four-week Wi-Fi comparison is now available in the main period list.
+The four-week Wi-Fi report now uses decimal GB and MB on Samsung One UI. The total can appear while the app list loads. Turn on End-of-day report to compare Wi-Fi and mobile data with the previous day, then tap the notification for details.
 
 Try **“Add 10 GB for 10 days”** in the offline assistant. Review the network, amount and exact dates before saving. If you omit the duration, Nexora asks for it. Your messages stay on your device. Install the signed update over your existing app to keep local data.
 
